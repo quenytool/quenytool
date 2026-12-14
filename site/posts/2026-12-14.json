@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-14",
+  "repos": [
+    {
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "lang": "TypeScript",
+      "stars_today": "2,731 stars today",
+      "total_stars": "103,035",
+      "forks": "9,775"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "lang": "JavaScript",
+      "stars_today": "1,524 stars today",
+      "total_stars": "39,986",
+      "forks": "2,830"
+    },
+    {
+      "name": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "lang": "Go",
+      "stars_today": "773 stars today",
+      "total_stars": "4,699",
+      "forks": "624"
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "desc": "Minecraft 26.3 rewritten in Rust.",
+      "lang": "Rust",
+      "stars_today": "131 stars today",
+      "total_stars": "12,404",
+      "forks": "2,437"
+    },
+    {
+      "name": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "desc": "Skills Catalog for Codex",
+      "lang": "Python",
+      "stars_today": "99 stars today",
+      "total_stars": "29,695",
+      "forks": "2,154"
+    },
+    {
+      "name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "lang": "Python",
+      "stars_today": "500 stars today",
+      "total_stars": "79,707",
+      "forks": "12,383"
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "lang": "TypeScript",
+      "stars_today": "3,388 stars today",
+      "total_stars": "14,389",
+      "forks": "1,848"
+    },
+    {
+      "name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "lang": "Rust",
+      "stars_today": "553 stars today",
+      "total_stars": "40,584",
+      "forks": "2,857"
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "lang": "TypeScript",
+      "stars_today": "672 stars today",
+      "total_stars": "53,836",
+      "forks": "6,556"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "lang": "Python",
+      "stars_today": "676 stars today",
+      "total_stars": "272,056",
+      "forks": "62,555"
+    },
+    {
+      "name": "qbittorrent/qBittorrent",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "desc": "qBittorrent BitTorrent client",
+      "lang": "C++",
+      "stars_today": "40 stars today",
+      "total_stars": "42,507",
+      "forks": "5,105"
+    },
+    {
+      "name": "openai/openai-cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "desc": "Examples and guides for using the OpenAI API",
+      "lang": "Jupyter Notebook",
+      "stars_today": "70 stars today",
+      "total_stars": "77,971",
+      "forks": "13,175"
+    },
+    {
+      "name": "Genymobile/scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "desc": "Display and control your Android device",
+      "lang": "C",
+      "stars_today": "165 stars today",
+      "total_stars": "157,548",
+      "forks": "14,442"
+    }
+  ],
+  "blog_md": "# 🍿 程序员今日吃瓜：hyperframes 爆火，TypeScript 又双叒叕赢了\n\n> 📅 2026-12-14  |  🔍 共收录 13 个热门项目\n\n早上好，各位键盘侠。今天的 GitHub Trending 告诉我们：世界各地的开发者们依然在不睡觉地写代码。以下是今日战况 ⬇️\n\n---\n\n## 📊 今日统计\n\n主力语言：**TypeScript**: 3 | **Python**: 3 | **Rust**: 2 | **JavaScript**: 1 | **Go**: 1\n\n> TypeScript 又来了。记住：any 是毒药，never 是解药。\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. heygen-com/hyperframes\n\n**heygen-com/hyperframes** — Open-source AI video editor: edit your own footage, or create and rema... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 2,731 stars today | 📦 总星 103,035 | 🍴 9,775 | 💻 TypeScript\n[🔗 查看项目](https://github.com/heygen-com/hyperframes)\n\n### 2. mksglu/context-mode\n\n**mksglu/context-mode** — 用 JavaScript 写就。今天获得了 1,524 stars today 颗星，证明 JavaScript 还活着且活得挺好。\n\n⭐ 1,524 stars today | 📦 总星 39,986 | 🍴 2,830 | 💻 JavaScript\n[🔗 查看项目](https://github.com/mksglu/context-mode)\n\n### 3. abhinavxd/libredesk\n\n**abhinavxd/libredesk** — Open-source, self-hosted customer support desk in a single b...  听起来像个周末项目，但它已经有 4,699 总星了。周末项目，认真的吗？\n\n⭐ 773 stars today | 📦 总星 4,699 | 🍴 624 | 💻 Go\n[🔗 查看项目](https://github.com/abhinavxd/libredesk)\n\n### 4. horizon-rust/horizon\n\n**horizon-rust/horizon** — Minecraft 26.3 rewritten in Rust.... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 131 stars today | 📦 总星 12,404 | 🍴 2,437 | 💻 Rust\n[🔗 查看项目](https://github.com/horizon-rust/horizon)\n\n### 5. openai/skills\n\n**openai/skills** 今天拿了 99 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 99 stars today | 📦 总星 29,695 | 🍴 2,154 | 💻 Python\n[🔗 查看项目](https://github.com/openai/skills)\n\n### 6. Alishahryar1/free-claude-code\n\n**Alishahryar1/free-claude-code** — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harne...  500 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 500 stars today | 📦 总星 79,707 | 🍴 12,383 | 💻 Python\n[🔗 查看项目](https://github.com/Alishahryar1/free-claude-code)\n\n### 7. twobirdsfly/Hentai-Park\n\n**twobirdsfly/Hentai-Park** — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform ad...  3,388 stars today 人今天被这个项目征服。它的存在证明了：好代码不需要 README 写三页。\n\n⭐ 3,388 stars today | 📦 总星 14,389 | 🍴 1,848 | 💻 TypeScript\n[🔗 查看项目](https://github.com/twobirdsfly/Hentai-Park)\n\n### 8. AlexsJones/llmfit\n\n**AlexsJones/llmfit** — Hundreds of models & providers. One command to find what run...  听起来像个周末项目，但它已经有 40,584 总星了。周末项目，认真的吗？\n\n⭐ 553 stars today | 📦 总星 40,584 | 🍴 2,857 | 💻 Rust\n[🔗 查看项目](https://github.com/AlexsJones/llmfit)\n\n### 9. KeygraphHQ/shannon\n\n**KeygraphHQ/shannon** — Shannon is an AI pentester for web applications and APIs. It...  听起来像个周末项目，但它已经有 53,836 总星了。周末项目，认真的吗？\n\n⭐ 672 stars today | 📦 总星 53,836 | 🍴 6,556 | 💻 TypeScript\n[🔗 查看项目](https://github.com/KeygraphHQ/shannon)\n\n### 10. NousResearch/hermes-agent\n\n**NousResearch/hermes-agent** 今天拿了 676 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 676 stars today | 📦 总星 272,056 | 🍴 62,555 | 💻 Python\n[🔗 查看项目](https://github.com/NousResearch/hermes-agent)\n\n---\n\n## 🫡 荣誉提名\n\n- **qbittorrent/qBittorrent** — qBittorrent BitTorrent client  ⭐ 40 stars today\n- **openai/openai-cookbook** — Examples and guides for using the OpenAI API  ⭐ 70 stars today\n- **Genymobile/scrcpy** — Display and control your Android device  ⭐ 165 stars today\n\n---\n\n以上就是今天的 GitHub 热搜。去 star 吧，反正你的 repo 列表已经 3000+ 了，不在乎多几个。\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-14T14:40:16.420103+00:00"
+}
