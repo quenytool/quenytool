@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-30",
+  "repos": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "lang": "Python",
+      "stars_today": "2,086 stars today",
+      "total_stars": "13,703",
+      "forks": "1,115"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "stars_today": "2,508 stars today",
+      "total_stars": "30,864",
+      "forks": "5,427"
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "lang": "Python",
+      "stars_today": "1,197 stars today",
+      "total_stars": "24,130",
+      "forks": "3,108"
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "lang": "Rust",
+      "stars_today": "1,877 stars today",
+      "total_stars": "5,477",
+      "forks": "2,226"
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "lang": "TypeScript",
+      "stars_today": "295 stars today",
+      "total_stars": "8,280",
+      "forks": "620"
+    },
+    {
+      "name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "lang": "Go",
+      "stars_today": "280 stars today",
+      "total_stars": "96,850",
+      "forks": "11,876"
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "lang": "Python",
+      "stars_today": "1,676 stars today",
+      "total_stars": "130,694",
+      "forks": "11,723"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "stars_today": "1,134 stars today",
+      "total_stars": "361,297",
+      "forks": "30,569"
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "lang": "Rust",
+      "stars_today": "561 stars today",
+      "total_stars": "133,280",
+      "forks": "8,164"
+    },
+    {
+      "name": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "lang": "JavaScript",
+      "stars_today": "692 stars today",
+      "total_stars": "18,076",
+      "forks": "1,725"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "lang": "Python",
+      "stars_today": "390 stars today",
+      "total_stars": "277,714",
+      "forks": "63,861"
+    }
+  ],
+  "blog_md": "# 📡 GitHub 雷达 2026-12-30：agent-sprite-forge 带着 2,086 stars today 颗星杀过来了\n\n> 📅 2026-12-30  |  🔍 共收录 11 个热门项目\n\n每天打开 GitHub Trending 的瞬间，就像拆盲盒——你不知道会看到一个改变世界的项目，还是又一个「用 Rust 重写一切」的尝试。今日拆盒结果如下：\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 5 | **Rust**: 2 | **TypeScript**: 1 | **Go**: 1 | **Shell**: 1\n\n> Python 再次上榜。简单、优雅，唯一的问题是缩进错了会爆炸 🐍\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. 0x0funky/agent-sprite-forge\n\n**0x0funky/agent-sprite-forge** — Agent skills that turn a request into 2D game art: character...  听起来像个周末项目，但它已经有 13,703 总星了。周末项目，认真的吗？\n\n⭐ 2,086 stars today | 📦 总星 13,703 | 🍴 1,115 | 💻 Python\n[🔗 查看项目](https://github.com/0x0funky/agent-sprite-forge)\n\n### 2. BitterSecurity/Decepticon\n\n**BitterSecurity/Decepticon** — Autonomous Hacking Agent for Red Team... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 2,508 stars today | 📦 总星 30,864 | 🍴 5,427 | 💻 Python\n[🔗 查看项目](https://github.com/BitterSecurity/Decepticon)\n\n### 3. Thysrael/Horizon\n\n**Thysrael/Horizon** — 用 Python 写就。今天获得了 1,197 stars today 颗星，证明 Python 还活着且活得挺好。\n\n⭐ 1,197 stars today | 📦 总星 24,130 | 🍴 3,108 | 💻 Python\n[🔗 查看项目](https://github.com/Thysrael/Horizon)\n\n### 4. thisnick/agent-wechat\n\n**thisnick/agent-wechat** — Rust 写的，当然好（不是）。Open source WeChat client alternative for desktop, CLI, API ...  1,877 stars today 人表示「先 star 为敬」。\n\n⭐ 1,877 stars today | 📦 总星 5,477 | 🍴 2,226 | 💻 Rust\n[🔗 查看项目](https://github.com/thisnick/agent-wechat)\n\n### 5. shinyobjectz/raea\n\n**shinyobjectz/raea** — 用 TypeScript 写就。今天获得了 295 stars today 颗星，证明 TypeScript 还活着且活得挺好。\n\n⭐ 295 stars today | 📦 总星 8,280 | 🍴 620 | 💻 TypeScript\n[🔗 查看项目](https://github.com/shinyobjectz/raea)\n\n### 6. infiniflow/ragflow\n\n**infiniflow/ragflow** — Go 写的，当然好（不是）。RAGFlow is an agent-native database: a Retrieval-Augmented G...  280 stars today 人表示「先 star 为敬」。\n\n⭐ 280 stars today | 📦 总星 96,850 | 🍴 11,876 | 💻 Go\n[🔗 查看项目](https://github.com/infiniflow/ragflow)\n\n### 7. Panniantong/Agent-Reach\n\n**Panniantong/Agent-Reach** — Give your AI agent eyes to see the entire internet. Read & s...  听起来像个周末项目，但它已经有 130,694 总星了。周末项目，认真的吗？\n\n⭐ 1,676 stars today | 📦 总星 130,694 | 🍴 11,723 | 💻 Python\n[🔗 查看项目](https://github.com/Panniantong/Agent-Reach)\n\n### 8. mattpocock/skills\n\n**mattpocock/skills** — Skills for Real Engineers. Straight from my .agents directory.... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 1,134 stars today | 📦 总星 361,297 | 🍴 30,569 | 💻 Shell\n[🔗 查看项目](https://github.com/mattpocock/skills)\n\n### 9. pbakaus/impeccable\n\n**pbakaus/impeccable** 今天拿了 561 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 561 stars today | 📦 总星 133,280 | 🍴 8,164 | 💻 Rust\n[🔗 查看项目](https://github.com/pbakaus/impeccable)\n\n### 10. HeyPuter/everything\n\n**HeyPuter/everything** 今天拿了 692 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 692 stars today | 📦 总星 18,076 | 🍴 1,725 | 💻 JavaScript\n[🔗 查看项目](https://github.com/HeyPuter/everything)\n\n---\n\n## 🫡 荣誉提名\n\n- **NousResearch/hermes-agent** — The agent that grows with you  ⭐ 390 stars today\n\n---\n\n如果你觉得这些项目不够有趣，不妨自己造一个——然后你就会发现，GitHub Trending 上的项目背后都是无数个不眠之夜。🌙\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2026-12-30T06:57:49.600275+00:00"
+}
