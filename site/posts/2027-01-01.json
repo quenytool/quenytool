@@ -1,0 +1,106 @@
+{
+  "date": "2027-01-01",
+  "repos": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "lang": "Python",
+      "stars_today": "1,260 stars today",
+      "total_stars": "16,201",
+      "forks": "1,314"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "stars_today": "1,489 stars today",
+      "total_stars": "363,856",
+      "forks": "30,774"
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "lang": "TypeScript",
+      "stars_today": "207 stars today",
+      "total_stars": "56,113",
+      "forks": "6,624"
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "lang": "Python",
+      "stars_today": "968 stars today",
+      "total_stars": "90,773",
+      "forks": "7,285"
+    },
+    {
+      "name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "lang": "Python",
+      "stars_today": "152 stars today",
+      "total_stars": "43,139",
+      "forks": "3,587"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "lang": "TypeScript",
+      "stars_today": "1,189 stars today",
+      "total_stars": "227,602",
+      "forks": "11,872"
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "lang": "TypeScript",
+      "stars_today": "318 stars today",
+      "total_stars": "9,867",
+      "forks": "703"
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "lang": "Go",
+      "stars_today": "35 stars today",
+      "total_stars": "8,847",
+      "forks": "603"
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "lang": "Python",
+      "stars_today": "376 stars today",
+      "total_stars": "88,427",
+      "forks": "12,668"
+    },
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "lang": "Rust",
+      "stars_today": "1,774 stars today",
+      "total_stars": "8,112",
+      "forks": "569"
+    },
+    {
+      "name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "desc": "See, listen, and speak while thinking and acting.",
+      "lang": "Python",
+      "stars_today": "213 stars today",
+      "total_stars": "28,141",
+      "forks": "2,215"
+    }
+  ],
+  "blog_md": "# ⚡️ GitHub 热搜榜 2027-01-01：agent-sprite-forge 让 1,260 stars today 个开发者点了收藏\n\n> 📅 2027-01-01  |  🔍 共收录 11 个热门项目\n\n今日 GitHub 浓度检测完毕。以下是高浓度项目报告 ☕️\n\n---\n\n## 📊 今日统计\n\n主力语言：**Python**: 5 | **TypeScript**: 3 | **Shell**: 1 | **Go**: 1 | **Rust**: 1\n\n> Python 再次上榜。简单、优雅，唯一的问题是缩进错了会爆炸 🐍\n\n---\n\n## 🔥 热门项目 Top 10\n\n### 1. 0x0funky/agent-sprite-forge\n\n**0x0funky/agent-sprite-forge** 今天拿了 1,260 stars today 颗星星，比某些人一辈子拿的赞还多 ⭐\n\n⭐ 1,260 stars today | 📦 总星 16,201 | 🍴 1,314 | 💻 Python\n[🔗 查看项目](https://github.com/0x0funky/agent-sprite-forge)\n\n### 2. mattpocock/skills\n\n**mattpocock/skills** — 用 Shell 写就。今天获得了 1,489 stars today 颗星，证明 Shell 还活着且活得挺好。\n\n⭐ 1,489 stars today | 📦 总星 363,856 | 🍴 30,774 | 💻 Shell\n[🔗 查看项目](https://github.com/mattpocock/skills)\n\n### 3. KeygraphHQ/shannon\n\n**KeygraphHQ/shannon** — TypeScript 写的，当然好（不是）。Shannon is an AI pentester for web applications and APIs. It...  207 stars today 人表示「先 star 为敬」。\n\n⭐ 207 stars today | 📦 总星 56,113 | 🍴 6,624 | 💻 TypeScript\n[🔗 查看项目](https://github.com/KeygraphHQ/shannon)\n\n### 4. opendatalab/MinerU\n\n**opendatalab/MinerU** — Transforms complex documents like PDFs and Office docs into LLM-ready ... 翻译成人话就是：又一个「简单、快速、强大」的东西，而且这次可能是真的。\n\n⭐ 968 stars today | 📦 总星 90,773 | 🍴 7,285 | 💻 Python\n[🔗 查看项目](https://github.com/opendatalab/MinerU)\n\n### 5. soxoj/maigret\n\n**soxoj/maigret** — 如果你还没 star，那你可能错过了今天的船票。152 stars today 人已经上船了。\n\n⭐ 152 stars today | 📦 总星 43,139 | 🍴 3,587 | 💻 Python\n[🔗 查看项目](https://github.com/soxoj/maigret)\n\n### 6. firecrawl/firecrawl\n\n**firecrawl/firecrawl** — TypeScript 写的，当然好（不是）。Firecrawl is the knowledge infrastructure to make your agent...  1,189 stars today 人表示「先 star 为敬」。\n\n⭐ 1,189 stars today | 📦 总星 227,602 | 🍴 11,872 | 💻 TypeScript\n[🔗 查看项目](https://github.com/firecrawl/firecrawl)\n\n### 7. shinyobjectz/raea\n\n**shinyobjectz/raea** — 如果你还没 star，那你可能错过了今天的船票。318 stars today 人已经上船了。\n\n⭐ 318 stars today | 📦 总星 9,867 | 🍴 703 | 💻 TypeScript\n[🔗 查看项目](https://github.com/shinyobjectz/raea)\n\n### 8. hatchet-dev/hatchet\n\n**hatchet-dev/hatchet** — 用 Go 写就。今天获得了 35 stars today 颗星，证明 Go 还活着且活得挺好。\n\n⭐ 35 stars today | 📦 总星 8,847 | 🍴 603 | 💻 Go\n[🔗 查看项目](https://github.com/hatchet-dev/hatchet)\n\n### 9. bytedance/deer-flow\n\n**bytedance/deer-flow** — 用 Python 写就。今天获得了 376 stars today 颗星，证明 Python 还活着且活得挺好。\n\n⭐ 376 stars today | 📦 总星 88,427 | 🍴 12,668 | 💻 Python\n[🔗 查看项目](https://github.com/bytedance/deer-flow)\n\n### 10. physicsdolphin/nv-uefi-unlocker\n\n**physicsdolphin/nv-uefi-unlocker** — 如果你还没 star，那你可能错过了今天的船票。1,774 stars today 人已经上船了。\n\n⭐ 1,774 stars today | 📦 总星 8,112 | 🍴 569 | 💻 Rust\n[🔗 查看项目](https://github.com/physicsdolphin/nv-uefi-unlocker)\n\n---\n\n## 🫡 荣誉提名\n\n- **OpenBMB/MiniCPM-o** — See, listen, and speak while thinking and acting.  ⭐ 213 stars today\n\n---\n\n散会！今天又有 N 个新项目加入了你的「迟早会看」收藏夹。我懂的。\n\n---\n\n*🤖 本文由自动化脚本生成。幽默感如有冒犯，纯属巧合。数据来源：github.com/trending*",
+  "generated_at": "2027-01-01T07:26:06.748781+00:00"
+}
